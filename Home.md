@@ -41,15 +41,15 @@ A demo of an app running on android platform that can store blood pressure and h
 
 
 ### <ins> *Unit Test video link:* </ins>
-
+https://drive.google.com/file/d/1SwMuBz69g_vvE-E8f1TpwrUHZJyarLQn/view?usp=drive_link
 
 
 
 ### <ins> *UI Test video link:* </ins>
-
+https://drive.google.com/file/d/16DmFQXl-qZJhu4WsZ5P4mZQj2jtZjaaO/view?usp=drive_link
 
 ### <ins> *UI Test screen video link:* </ins>
-
+https://drive.google.com/file/d/1ltJnJwuW3U20qddpW63YMYUuP-67xp-g/view?usp=drive_link
 
 ### <ins> *App Test video link:* </ins>
-
+https://drive.google.com/file/d/1lw5tV4VB-0no3NJwUFjruu_euP4yt32S/view?usp=drive_link
