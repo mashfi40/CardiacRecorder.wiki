@@ -36,7 +36,7 @@ A demo of an app running on android platform that can store blood pressure and h
 ### <ins> *UML Diagram:* </ins>
 <br>
 <br>
-<img src = "https://github.com/tazrin41/image/blob/main/UML_Diagram.png" alt = "Splash Screen" title = "Splash Screen" width = "1000" >
+<img src = "https://github.com/mashfi40/image/blob/main/1688642173844.jpg" alt = "Splash Screen" title = "Splash Screen" width = "1000" >
 
 
 
