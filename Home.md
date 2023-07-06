@@ -2,7 +2,7 @@ A demo of an app running on android platform that can store blood pressure and h
 
 | Mashhura Mashfi | Farhana Tazrin |
 |---------|---------|
-| <img src = "https://github.com/tazrin41/image/blob/main/IMG20230626170527.jpg" alt = "Main Activity" title = "Main Activity" width = "270"> |<img src = "https://github.com/tazrin41/image/blob/main/IMG_20230706_113601.jpg" alt = "Main Activity" title = "Main Activity" width = "270" height="500">  |
+| <img src = "https://github.com/tazrin41/image/blob/main/IMG20230626170527.jpg" alt = "Main Activity" title = "Main Activity" width = "270"> |<img src = "https://github.com/tazrin41/image/blob/main/IMG_20230706_113601.jpg" alt = "Main Activity" title = "Main Activity" width = "270" height="400">  |
 | Roll - 1907040 | Roll - 19070041 |
 |  Github profile - https://github.com/mashfi40 |Github Profile - profile link - https://github.com/tazrin41| 
 
