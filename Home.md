@@ -39,8 +39,6 @@ A demo of an app running on android platform that can store blood pressure and h
 <img src = "https://github.com/tazrin41/image/blob/main/UML_Diagram.png" alt = "Splash Screen" title = "Splash Screen" width = "1000" >
 
 
-* More details about this android application project can be found <a href="https://github.com/Newbie053/CardiacRecorder2.0/wiki">here</a>
-
 
 ### <ins> *Unit Test video link:* </ins>
 
